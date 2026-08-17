@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.pem
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Spark / Delta
+checkpoints/
+spark-warehouse/
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
